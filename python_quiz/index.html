@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <title>Python Lern-Quiz</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="style.css" rel="stylesheet" />
+</head>
+<body>
+  <main class="container">
+    <h1>Python Lern‑Quiz</h1>
+    <p class="lead">
+      Beantworte 15 Fragen zu Python, wenn du <strong>mindestens 10 von 15 Fragen</strong> richtig hast, bekommst du einen eigenen Task. Viel Erfolg :)
+    </p>
+
+    <div id="quiz"></div>
+
+    <div class="actions">
+      <button id="submit" class="btn">Abschließen</button>
+      <button id="reset" class="btn btn-secondary" title="Löscht lokale Antworten & Score">Zurücksetzen</button>
+    </div>
+
+    <div id="result" class="result"></div>
+
+    <section id="task" class="task" style="display:none;">
+      <h2>Mini‑Python‑Aufgabe (Einsteiger+)</h2>
+      <details open>
+        <summary>Aufgabenbeschreibung</summary>
+        <div id="beginner-task-content">
+          <!-- Inhalt wird aus script.js eingefügt -->
+        </div>
+      </details>
+      <p>
+        Die Aufgaben für <strong>Mittel</strong> und <strong>Schwer</strong> findest du als separate Dateien:
+        <code>aufgabe_mittel.txt</code> und <code>aufgabe_schwer.txt</code>.
+      </p>
+    </section>
+
+    <footer class="footer">
+      <small>Schau-Rein 2026
+        <span id="meta"></span>
+      </small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

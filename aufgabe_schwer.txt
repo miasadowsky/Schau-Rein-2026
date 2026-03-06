@@ -1,0 +1,28 @@
+SCHWERE AUFGABE: TASCHENRECHNER
+
+Ziel:
+Programmiere einen einfachen Taschenrechner, der mindestens +, -, * und / kann.
+
+Anforderungen:
+- Frage nacheinander ab:
+  1) erste Zahl
+  2) Operator (+, -, *, /)
+  3) zweite Zahl
+- Berechne das Ergebnis und gib es aus.
+- Prüfe Division durch 0 und gib in dem Fall eine Fehlermeldung aus.
+
+Hinweise:
+- a = float(input("Erste Zahl: "))
+- op = input("Operator (+ - * /): ")
+- b = float(input("Zweite Zahl: "))
+- if / elif / else zur Entscheidung
+
+Testbeispiele:
+5 + 3  -> 8
+10 - 2 -> 8
+4 * 6  -> 24
+8 / 2  -> 4
+
+Dateiname deiner Lösung: taschenrechner.py
+Ausführen (Terminal):
+python taschenrechner.py

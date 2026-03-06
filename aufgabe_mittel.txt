@@ -1,0 +1,28 @@
+AUFGABE MITTEL: PASSWORTGENERATOR
+
+Ziel:
+Schreibe ein Python-Programm, das zufällige Passwörter erzeugt.
+
+Anforderungen:
+- Nutzer gibt die Länge des Passworts ein (z. B. 8–20).
+- Verwende zufällige Zeichen aus Kleinbuchstaben, Großbuchstaben und Ziffern.
+- Optional: Sonderzeichen ergänzen.
+
+Hilfestellungen:
+1) import random
+2) Mögliche Zeichen (Beispiele):
+   letters_lower = "abcdefghijklmnopqrstuvwxyz"
+   letters_upper = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+   digits = "0123456789"
+   symbols = "!@#$%&*-_+?"   # optional
+3) Erzeuge einen gemeinsamen Zeichenvorrat (Pool).
+4) Wähle in einer Schleife zufällige Zeichen: random.choice(pool).
+5) Baue daraus einen String und gib ihn mit print() aus.
+
+Optional:
+- Nutzer kann auch die Anzahl der Passwörter bestimmen.
+- Eingaben prüfen (z. B. Mindestlänge 4).
+
+Dateiname deiner Lösung: passwort_generator.py
+Ausführen (Terminal):
+python passwort_generator.py

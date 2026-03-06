@@ -1,0 +1,29 @@
+EINSTEIGER+ AUFGABE: NOTENDURCHSCHNITT & RÜCKMELDUNG
+
+Ziel:
+Schreibe ein Python-Programm, das drei Schulnoten (1–6, Kommazahlen erlaubt) einliest,
+den Durchschnitt berechnet (auf 2 Nachkommastellen runden) und eine passende Rückmeldung ausgibt.
+
+Anforderungen:
+1) Frage nacheinander nach drei Noten: note1, note2, note3.
+2) Wandle die Eingaben in float um.
+3) Prüfe: Jede Note muss im Bereich 1 bis 6 liegen. Wenn nicht, gib eine Fehlermeldung aus.
+4) Berechne den Durchschnitt und gib ihn aus, z. B. "Durchschnitt: 2.67".
+5) Wenn Durchschnitt <= 2.0: "Sehr gut!"
+   Wenn <= 3.0: "Gut!"
+   Wenn <= 4.0: "Bestanden."
+   Sonst: "Nicht bestanden."
+
+Bausteine:
+- input(), float(), print()
+- if / elif / else
+- round(zahl, 2)
+
+Beispiel (Erwartung):
+Eingaben: 1.7, 2.3, 2.0 → Durchschnitt 2.00 → "Gut!"
+Eingaben: 3, 4, 4.5     → Durchschnitt 3.83 → "Bestanden."
+Eingaben: 1, 1, 1       → Durchschnitt 1.00 → "Sehr gut!"
+
+Dateiname deiner Lösung: notendurchschnitt.py
+Ausführen (Terminal):
+python notendurchschnitt.py
