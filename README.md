@@ -18,8 +18,8 @@ Es enthält ein **browserbasiertes Offline‑Quiz** und mehrere **Programmierung
 
 Wenn du bereits Python-/Programmier Grundlagen hast:
 
-➡ Du musst das Quiz **nicht machen**.  
-➡ Du kannst direkt mit `aufgabe_mittel.txt` oder `aufgabe_schwer.txt` beginnen.  
+- Du musst das Quiz **nicht machen**.
+- Du kannst direkt mit `aufgabe_mittel.txt` oder `aufgabe_schwer.txt` beginnen.  
 
 Einfach Aufgabe lesen → eigene Datei erstellen und starten
 
@@ -36,4 +36,5 @@ Einfach Aufgabe lesen → eigene Datei erstellen und starten
 ### Variante B – Git über das Terminal
 ```bash
 git clone <REPO-URL>
+
 
